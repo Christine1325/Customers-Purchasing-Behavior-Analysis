@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-13T08:17:06.995669Z",
+  "_captured_run_id": "r_5c65be7186d9453cbbc85c7f7da98c37",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table WORK.R_F_M created, with 40 rows and 25 columns.",
+    "NOTE: The data set CY.CUS_BEHAVIORS has 40 observations and 45 variables.",
+    "NOTE: The data set CY.CUS_EDA_GROUP has 40 observations and 76 variables.",
+    "NOTE: The data set WORK.R_F_M01 has 40 observations and 26 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

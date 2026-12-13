@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-13T08:17:10.677720Z",
+  "_captured_run_id": "r_2f7de11e03c04f66922be4f7984806b1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set CY.CUS_BEHAVIORS has 100 observations and 51 variables.",
+    "NOTE: The data set CY.CUS_EDA_GROUP has 100 observations and 82 variables.",
+    "NOTE: The data set CY.CUS_FOR_LOG_MODEL has 100 observations and 50 variables.",
+    "NOTE: The data set WORK.TRAINING has 100 observations and 50 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,290 @@
+data cy.cus_behaviors;
+length JOB $ 10 SEX $ 8 STATENAME $ 8 COUNTY $ 8 STATECOD $ 2 NUMKID_BIN $ 3;
+input ACCTNUM PURCHASE DAYS_BECUS JOB $ MARITAL SEX $ AGE RACE EDLEVEL NUMKIDS NUMCARS STATENAME $ REGION INCOME HOMEVAL APRTMNT TELIND TMKTORD VALRATIO RETURN PROMO7 PROMO13 TRAVTIME FREQUENT AMOUNT RECENCY CUSTDATE COUNTYNUM COUNTY $ STATECOD $ LUXURY NUMKID_BIN $ APPAREL BLANKETS COATS DINING DISHES DOMESTIC FLATWARE HHAPPAR HOMEACC JEWELRY KITCHEN LAMPS LEISURE LINENS MENSWARE OUTDOOR TOWELS WAPPAR WCOAT;
+datalines;
+2001 0 548 Teacher 0 male 45 4 4 2 0 Texas 4 33593 127372 1 0 0 6.7 0 12 36 27 5.73 133 208 19001 25 Brown IA 1 3+ 0 3 1 4 4 0 1 4 1 1 0 4 0 0 3 0 3 0 1
+2002 1 613 Nurse 0 female 28 4 1 2 3 Texas 4 31764 62876 0 1 1 3.3 5 31 18 10 1.36 888 85 19002 31 Clark IA 1 3+ 0 0 3 0 2 1 0 0 0 1 0 0 4 4 3 0 2 4 4
+2003 1 516 Nurse 1 male 33 3 3 2 3 Texas 2 42216 108656 0 1 0 10.58 1 25 38 18 4.0 226 106 19003 37 Brown OH 1 1-2 0 3 0 4 3 0 3 0 2 0 2 4 2 2 3 0 3 2 2
+2004 0 612 Teacher 1 male 23 5 4 2 2 Texas 1 37434 67274 0 1 0 4.01 5 21 9 20 2.34 681 119 19004 47 Clark TX 1 0 4 2 1 4 2 0 4 3 0 3 0 4 3 2 3 0 2 0 0
+2005 1 601 Sales 1 female 26 4 3 1 0 Texas 3 26581 69228 1 0 0 8.06 . 34 24 24 1.13 173 231 19005 49 Adams IA 0 0 0 0 4 4 2 0 3 4 2 0 3 0 0 2 0 3 0 4 2
+2006 0 590 Nurse 0 female 21 5 3 1 1 Texas 1 28323 68978 0 1 1 8.78 . 55 21 27 3.47 647 20 19006 27 Brown IA 0 1-2 0 0 0 1 2 4 4 2 0 1 4 4 3 1 2 4 4 3 0
+2007 0 504 Clerk 0 female 30 5 4 0 1 Texas 3 34664 46293 1 1 0 2.16 . 22 14 15 1.21 899 21 19007 41 Clark TX 0 1-2 2 3 3 0 0 0 1 0 2 0 1 1 4 1 0 0 1 0 3
+2008 1 552 Teacher 1 female 33 2 4 3 0 Iowa 3 31400 102115 1 0 1 7.6 3 38 15 17 0.97 511 169 19008 29 Brown TX 1 0 3 1 3 0 1 0 0 4 4 4 0 0 0 0 4 3 1 0 2
+2009 1 511 Nurse 1 male 20 3 4 1 3 Ohio 2 39823 97577 1 0 1 9.7 1 23 13 17 1.27 120 285 19009 20 Brown IA 0 3+ 2 3 2 0 3 0 0 2 3 0 2 0 1 0 1 2 0 3 3
+2010 0 525 Teacher 1 female 38 1 4 0 1 Ohio 2 40493 67943 1 1 1 7.42 5 19 20 27 2.02 624 344 19010 43 Brown IA 0 1-2 0 3 4 4 2 2 1 0 3 3 1 0 1 1 0 3 2 2 4
+2011 1 498 Teacher 1 male 40 5 3 3 3 Texas 4 24321 117659 0 0 0 7.02 3 47 10 17 3.24 431 116 19011 16 Adams IA 0 0 4 0 2 0 4 2 2 0 0 1 3 4 2 0 0 3 0 2 2
+2012 1 506 Teacher 1 male 22 1 4 0 3 Ohio 3 35460 128671 0 0 0 7.43 0 16 38 19 2.17 258 8 19012 48 Clark TX 0 0 0 0 3 2 1 2 4 3 2 2 3 0 4 4 3 3 3 1 4
+2013 0 621 Sales 0 female 26 5 3 0 2 Texas 2 42174 83032 1 0 0 11.05 2 59 20 19 3.22 366 140 19013 24 Clark IA 0 0 0 0 2 0 4 2 0 0 4 2 1 3 2 3 2 0 2 0 0
+2014 0 581 Nurse 1 male 44 1 2 0 1 Ohio 1 23398 55096 1 1 0 1.84 1 54 27 12 1.46 563 158 19014 45 Adams IA 0 1-2 2 0 1 0 4 0 2 4 0 4 2 0 0 3 0 1 0 4 0
+2015 0 579 Nurse 1 male 28 1 1 0 0 Ohio 4 31315 68290 1 0 1 9.32 3 19 5 24 1.5 251 55 19015 34 Brown OH 1 3+ 2 1 4 0 0 4 3 2 4 3 2 4 0 0 0 0 1 0 4
+2016 0 622 Clerk 1 female 44 1 2 1 2 Ohio 2 35085 123358 1 0 0 11.0 5 47 28 11 5.13 377 71 19016 10 Adams IA 0 1-2 3 3 1 4 4 0 2 2 3 4 1 0 0 1 3 0 4 4 0
+2017 1 528 Sales 0 male 41 2 4 3 2 Texas 3 38520 47327 1 0 1 7.37 . 32 27 25 5.62 869 370 19017 38 Brown IA 1 1-2 0 0 3 4 3 0 0 1 0 0 2 2 4 0 4 0 0 2 4
+2018 1 640 Teacher 0 female 45 4 2 1 1 Texas 4 38007 62746 1 1 0 10.61 0 45 11 20 4.13 779 40 19018 27 Brown TX 0 1-2 4 4 0 3 2 0 0 3 3 1 0 2 3 2 4 0 4 0 3
+2019 1 597 Clerk 0 male 26 4 1 1 2 Texas 1 33563 92097 1 0 0 11.07 . 56 34 28 3.48 229 286 19019 28 Adams TX 1 1-2 0 4 1 4 3 3 0 0 0 0 4 2 4 3 2 4 4 2 3
+2020 0 482 Clerk 0 male 26 5 3 3 2 Texas 2 31402 126786 1 0 1 9.69 3 50 38 25 3.37 362 26 19020 11 Adams TX 0 1-2 3 0 2 1 1 4 4 0 1 1 2 2 3 2 1 0 1 3 4
+2021 1 516 Nurse 1 female 20 1 4 2 1 Iowa 1 24421 128720 1 0 1 3.03 3 23 11 12 3.29 796 247 19021 12 Clark TX 1 1-2 0 0 0 4 3 0 2 0 3 0 4 2 3 2 0 1 3 0 1
+2022 1 524 Sales 1 female 29 4 3 0 0 Texas 2 17752 90075 1 0 0 7.84 1 33 19 20 2.31 536 299 19022 9 Brown OH 1 0 2 4 4 4 4 0 2 4 0 3 2 4 0 4 0 1 3 3 3
+2023 1 631 Clerk 1 female 21 1 3 2 0 Ohio 4 17469 68231 0 0 0 10.39 5 12 39 17 1.76 683 155 19023 48 Brown TX 0 0 2 1 0 4 0 1 1 1 0 3 1 1 1 4 4 0 3 0 1
+2024 1 595 Nurse 0 male 28 4 4 0 3 Texas 3 43281 64151 1 1 1 2.1 . 44 11 28 5.49 723 226 19024 14 Adams TX 1 3+ 0 0 0 4 4 0 1 0 0 1 2 0 1 1 3 0 1 4 3
+2025 1 505 Nurse 1 male 22 1 4 1 0 Texas 1 30266 90663 1 0 0 8.31 1 14 10 18 3.96 642 84 19025 7 Clark TX 0 1-2 0 0 2 0 0 4 2 1 0 1 0 0 0 0 0 2 3 3 0
+2026 0 578 Nurse 1 male 22 5 3 3 1 Iowa 4 15516 97988 1 1 0 2.47 3 45 14 13 1.91 730 320 19026 18 Adams TX 1 3+ 0 0 3 3 0 0 2 0 3 2 4 0 0 0 3 3 0 1 3
+2027 0 543 Teacher 1 male 36 4 1 3 1 Texas 3 31727 43323 1 0 0 10.5 0 34 27 14 1.87 232 344 19027 19 Adams IA 1 0 2 0 1 0 1 2 4 2 2 0 4 4 0 0 0 4 2 0 1
+2028 0 549 Nurse 0 female 27 4 4 0 2 Ohio 2 22183 61141 1 0 0 5.82 3 25 35 20 4.12 525 93 19028 26 Clark IA 1 0 0 2 1 2 1 0 1 1 1 2 3 3 1 0 2 0 1 2 1
+2029 1 605 Sales 1 male 30 1 3 0 1 Ohio 4 41154 71977 1 1 1 11.48 0 49 35 10 1.41 245 393 19029 43 Clark IA 0 3+ 2 1 3 3 2 3 3 1 1 4 2 0 3 0 0 3 4 3 3
+2030 0 566 Sales 0 male 41 5 4 1 2 Ohio 4 18417 34933 0 1 1 2.85 . 59 40 27 1.55 737 193 19030 2 Clark TX 1 3+ 0 1 4 1 0 0 4 0 3 1 0 4 4 1 4 1 0 0 0
+2031 1 528 Nurse 0 female 45 5 4 0 1 Texas 2 43759 48640 1 1 0 3.89 1 37 37 18 1.91 147 75 19031 33 Clark OH 1 1-2 0 2 0 4 3 4 0 0 1 0 2 4 4 0 2 0 3 0 3
+2032 1 555 Nurse 0 male 22 5 4 0 2 Ohio 4 29795 58430 0 1 1 11.17 0 20 34 27 2.1 448 221 19032 27 Adams TX 1 0 3 3 1 3 3 0 1 0 4 1 0 0 0 2 0 1 2 0 1
+2033 0 577 Clerk 1 female 28 5 3 1 0 Ohio 4 40594 123312 1 0 0 5.2 1 54 18 28 5.76 236 354 19033 34 Clark IA 0 3+ 0 4 0 0 4 0 2 0 0 4 4 0 1 3 3 0 0 0 4
+2034 0 489 Sales 0 female 22 5 3 2 1 Ohio 2 32893 41721 0 1 0 6.24 3 50 24 26 2.88 709 239 19034 2 Brown IA 0 1-2 4 4 2 3 2 4 0 3 0 0 4 3 3 1 4 2 0 1 0
+2035 1 485 Nurse 1 female 33 2 4 0 0 Texas 4 25913 32741 0 0 0 10.84 3 51 22 22 0.88 510 140 19035 37 Adams OH 1 3+ 2 2 3 2 2 2 2 0 3 3 4 3 4 2 0 2 3 0 4
+2036 1 553 Clerk 1 male 21 1 3 1 2 Ohio 4 27672 100300 1 1 1 2.92 0 60 29 16 4.62 845 247 19036 9 Clark OH 0 3+ 2 3 4 0 0 2 3 3 4 0 4 4 0 4 0 0 0 0 1
+2037 1 536 Clerk 0 female 41 5 1 0 3 Ohio 4 28232 71488 0 0 1 5.96 1 56 29 12 0.6 855 210 19037 43 Brown IA 0 0 2 1 4 2 3 2 3 1 0 2 0 1 2 1 1 1 0 3 0
+2038 1 544 Nurse 1 female 25 4 4 2 1 Ohio 4 19681 81866 1 1 0 7.63 1 40 17 13 2.32 258 180 19038 4 Brown IA 1 1-2 2 4 2 1 1 3 0 0 3 4 0 0 3 3 4 0 0 0 4
+2039 0 529 Nurse 1 male 27 1 2 0 3 Texas 4 24726 74342 0 0 1 6.1 2 59 8 27 0.56 541 178 19039 30 Adams TX 1 1-2 4 0 2 0 0 0 0 4 0 0 2 0 2 0 1 0 0 2 4
+2040 1 611 Teacher 1 female 21 5 4 2 2 Iowa 4 33345 66376 0 0 1 4.57 5 35 32 23 2.83 226 309 19040 31 Brown TX 0 0 2 1 2 3 1 0 1 0 4 0 0 1 1 4 0 4 2 4 0
+2041 1 622 Sales 1 male 27 5 1 3 0 Texas 3 43683 112901 0 1 1 8.35 . 15 12 16 5.14 431 213 19041 44 Brown OH 1 0 4 0 0 0 0 4 4 1 3 0 2 3 0 2 0 0 1 0 2
+2042 1 562 Nurse 1 female 36 2 4 2 3 Texas 2 24572 99546 1 0 1 11.47 2 18 14 13 5.96 542 364 19042 16 Brown TX 0 0 0 0 4 0 1 1 3 1 3 0 0 3 2 2 2 4 0 3 4
+2043 1 597 Clerk 0 male 20 2 3 1 3 Texas 1 22933 126114 0 0 1 3.04 2 31 29 25 3.67 583 108 19043 41 Adams IA 0 0 1 2 0 0 4 4 3 4 0 3 3 1 3 2 1 0 2 0 3
+2044 1 481 Nurse 1 female 36 5 3 1 2 Texas 2 16621 38747 0 1 0 8.63 . 20 40 28 5.47 155 375 19044 48 Adams IA 1 1-2 1 0 1 1 0 0 0 3 0 0 0 1 4 2 3 2 1 3 2
+2045 0 622 Clerk 1 male 27 1 2 3 1 Ohio 2 29898 69387 1 0 0 3.04 5 38 7 17 4.03 843 186 19045 48 Clark TX 1 3+ 4 1 1 0 2 2 4 4 3 3 0 3 2 4 4 4 0 3 1
+2046 1 483 Teacher 0 male 21 3 3 2 3 Texas 3 20844 87765 0 1 0 2.8 0 17 34 20 2.2 837 124 19046 44 Adams TX 1 1-2 0 2 4 0 0 4 0 1 0 1 2 2 0 3 2 2 0 3 3
+2047 1 483 Nurse 0 female 34 2 3 2 0 Texas 2 44079 129017 0 1 0 9.76 1 58 5 27 5.9 326 107 19047 12 Adams IA 0 0 2 0 0 3 4 2 3 0 3 4 0 0 0 0 0 0 1 2 4
+2048 0 552 Teacher 0 male 22 1 3 0 1 Iowa 3 19034 73980 1 0 1 2.28 . 44 10 26 2.51 151 153 19048 26 Brown TX 1 1-2 1 4 2 0 0 3 1 4 0 2 2 0 3 2 1 4 2 3 2
+2049 0 609 Clerk 0 male 21 5 4 0 1 Ohio 2 19746 74324 0 0 1 8.7 3 26 40 10 3.42 163 281 19049 45 Adams OH 1 0 2 3 0 0 3 1 4 0 3 4 3 1 3 4 4 3 1 0 0
+2050 0 595 Teacher 0 female 24 4 3 3 2 Texas 4 17056 37398 1 0 1 10.92 3 36 15 27 2.08 160 185 19050 47 Adams IA 1 1-2 1 2 2 2 2 4 3 0 4 1 3 1 1 0 3 0 4 0 2
+2051 0 615 Clerk 0 female 33 2 1 3 2 Iowa 4 44049 32892 0 1 1 6.52 5 38 8 23 1.64 853 290 19051 8 Clark IA 1 0 0 0 3 0 0 4 0 4 2 4 3 1 4 0 2 0 0 0 4
+2052 1 508 Clerk 1 male 23 5 3 0 0 Iowa 1 32061 35122 0 0 0 3.79 1 57 10 11 2.24 187 387 19052 35 Adams IA 1 0 4 0 2 0 0 2 0 4 2 1 2 3 3 4 4 0 3 0 0
+2053 0 570 Clerk 0 female 41 2 2 0 2 Texas 1 17924 95849 1 0 0 8.18 . 48 8 20 5.78 594 140 19053 9 Brown OH 1 1-2 3 0 0 0 0 0 4 1 0 4 3 0 4 3 0 0 0 1 3
+2054 0 602 Sales 1 male 34 3 3 2 2 Texas 3 23641 84740 1 0 1 2.84 1 46 26 12 5.29 807 311 19054 27 Brown TX 1 0 2 3 3 0 2 4 1 0 3 1 1 0 2 1 0 1 1 2 0
+2055 1 530 Clerk 0 male 24 1 2 0 2 Ohio 1 33826 35503 1 0 1 9.6 . 51 29 23 1.51 864 296 19055 37 Clark IA 0 3+ 3 2 4 0 1 0 4 1 4 1 2 0 1 0 0 4 1 2 1
+2056 0 570 Clerk 0 male 26 2 3 1 1 Iowa 4 25236 79992 1 0 1 8.95 5 54 31 18 4.9 271 210 19056 25 Adams TX 1 0 1 2 4 4 3 1 4 0 2 1 4 3 0 4 0 0 2 4 0
+2057 0 494 Clerk 0 male 32 3 4 1 1 Iowa 1 29795 125286 0 1 1 1.2 . 43 5 12 5.87 790 231 19057 45 Adams OH 0 0 0 1 0 1 0 0 0 0 2 2 0 2 3 2 3 3 0 3 0
+2058 1 607 Teacher 0 female 24 3 4 3 2 Ohio 3 27721 63804 1 0 0 9.68 3 33 11 27 1.82 716 70 19058 27 Brown IA 0 0 0 2 2 3 0 1 2 4 1 1 4 2 2 3 4 3 3 0 2
+2059 1 610 Teacher 0 male 43 1 4 3 3 Ohio 1 23110 67311 1 1 1 3.89 2 39 11 26 3.71 757 292 19059 26 Brown TX 1 1-2 2 1 3 0 4 3 3 1 0 3 3 1 3 1 2 3 3 4 2
+2060 1 557 Clerk 1 female 26 2 3 3 2 Iowa 2 18314 61333 1 0 0 11.81 1 10 10 27 4.39 835 364 19060 21 Clark OH 0 1-2 4 3 4 2 3 2 0 1 0 1 3 0 3 1 4 3 2 2 0
+2061 0 640 Nurse 1 female 29 1 2 3 1 Ohio 2 27020 32313 0 1 1 1.19 5 23 39 11 1.17 697 274 19061 40 Adams TX 0 3+ 4 2 1 0 4 0 0 4 0 2 3 4 0 0 4 1 3 4 4
+2062 0 567 Teacher 1 male 21 5 3 1 2 Iowa 3 28275 37828 0 1 1 1.27 1 28 35 15 3.4 531 44 19062 39 Clark IA 1 1-2 1 1 0 2 1 1 0 4 4 1 0 2 3 2 0 0 1 1 1
+2063 1 493 Clerk 0 male 36 5 3 2 3 Texas 3 30720 80464 1 0 0 5.09 1 10 12 19 1.98 839 141 19063 19 Adams IA 1 1-2 2 0 2 3 0 3 0 1 3 2 3 4 1 1 2 2 0 1 4
+2064 0 537 Sales 0 female 40 1 3 2 2 Ohio 2 19505 38132 1 0 0 8.73 2 28 34 24 1.06 431 208 19064 13 Adams IA 0 1-2 0 1 4 0 3 0 0 0 1 3 4 3 1 4 1 0 2 1 0
+2065 1 515 Teacher 0 female 38 1 2 3 2 Texas 1 27274 116880 0 0 0 8.49 0 21 31 21 1.3 400 344 19065 41 Adams OH 0 3+ 2 0 3 4 0 0 0 2 4 1 0 2 1 1 4 0 3 2 4
+2066 1 581 Clerk 0 male 42 3 2 3 0 Iowa 1 19179 111044 1 1 0 3.36 2 38 6 27 1.47 173 331 19066 43 Adams IA 0 3+ 4 4 0 4 2 0 0 1 3 2 4 0 3 2 3 0 4 3 2
+2067 0 559 Nurse 1 female 36 4 4 3 1 Iowa 3 32144 101367 1 1 1 11.69 1 36 20 16 3.32 689 150 19067 39 Clark OH 1 1-2 3 4 3 1 0 0 0 4 4 4 0 4 0 1 3 4 3 3 4
+2068 1 615 Clerk 0 male 23 1 1 3 2 Texas 1 40599 114420 1 1 0 6.34 2 48 29 10 2.24 754 391 19068 30 Adams OH 1 0 1 2 2 2 2 0 2 0 4 3 2 4 1 2 4 4 2 3 0
+2069 1 539 Nurse 0 male 26 4 4 2 2 Ohio 2 44692 59002 0 0 1 11.68 3 46 31 15 4.21 836 99 19069 1 Brown OH 1 0 4 0 0 0 4 0 0 0 1 0 1 0 1 1 3 2 1 0 2
+2070 0 482 Sales 0 male 22 5 3 2 3 Ohio 3 23380 95961 1 1 1 4.09 5 47 25 21 0.6 825 15 19070 13 Brown IA 1 0 2 0 2 1 3 2 0 0 0 0 2 2 3 3 3 1 1 4 4
+2071 0 564 Teacher 0 male 44 1 1 1 3 Ohio 3 18444 122826 1 0 0 11.08 2 14 8 28 2.3 157 214 19071 28 Adams TX 0 0 3 4 0 0 3 0 1 1 4 0 0 4 3 0 0 3 2 3 0
+2072 0 560 Sales 0 male 20 5 3 3 0 Ohio 3 42741 38233 1 0 0 1.73 0 48 17 21 3.02 291 57 19072 30 Adams TX 0 0 3 4 2 1 0 0 4 1 1 1 4 0 2 0 0 0 0 1 4
+2073 0 547 Nurse 1 male 35 5 2 1 1 Ohio 3 21755 83217 0 1 0 2.43 3 23 31 22 2.68 445 336 19073 2 Adams OH 0 3+ 2 1 0 0 2 3 0 0 1 0 0 0 3 0 3 3 4 3 1
+2074 1 635 Clerk 1 male 45 2 3 0 2 Iowa 2 27006 34662 1 0 1 4.07 . 51 33 12 3.17 806 114 19074 8 Clark TX 1 0 3 1 1 1 1 0 2 0 1 2 2 2 0 0 2 1 0 0 0
+2075 1 549 Teacher 1 male 20 1 1 3 2 Iowa 4 23106 127363 1 1 1 4.6 5 47 9 23 4.29 521 117 19075 8 Clark IA 1 1-2 0 3 4 1 1 0 1 3 2 1 3 0 0 4 2 0 2 1 0
+2076 1 573 Clerk 1 female 23 5 3 1 0 Iowa 1 35862 37725 0 0 0 1.55 0 37 31 11 5.13 844 362 19076 3 Adams OH 1 3+ 0 1 3 0 4 3 0 3 4 3 1 3 0 2 1 3 1 2 3
+2077 0 482 Sales 0 female 24 2 2 1 3 Ohio 3 23870 120178 1 1 0 5.95 . 13 35 26 0.9 217 269 19077 19 Adams IA 1 0 3 1 0 0 0 0 2 0 0 3 1 0 0 0 0 1 2 2 3
+2078 0 629 Sales 0 male 25 2 3 1 1 Iowa 4 25865 117937 1 0 0 9.86 5 19 32 18 3.07 84 58 19078 49 Brown OH 1 0 0 4 0 4 0 0 4 2 0 3 4 1 4 2 2 0 0 1 2
+2079 0 574 Clerk 1 female 41 4 4 3 0 Ohio 3 37616 75568 1 0 0 2.53 3 29 23 27 3.25 360 142 19079 38 Adams OH 1 0 1 0 3 0 4 0 3 0 2 4 0 4 1 2 4 4 4 0 0
+2080 1 542 Teacher 1 male 20 5 1 3 2 Texas 4 44498 38369 0 0 1 3.77 . 26 34 12 5.15 58 234 19080 28 Clark IA 0 1-2 1 0 1 3 2 2 3 2 0 3 0 0 3 1 0 0 1 0 0
+2081 0 500 Clerk 0 male 37 2 3 3 1 Ohio 3 18317 78691 0 1 1 8.6 . 41 27 23 3.81 612 385 19081 31 Brown OH 0 0 4 4 0 4 0 2 0 1 0 1 3 4 1 4 3 2 1 1 0
+2082 1 558 Sales 0 male 39 1 1 1 0 Texas 1 30089 52636 1 1 0 10.67 2 22 10 27 2.65 484 352 19082 40 Brown IA 1 0 0 0 1 1 2 1 3 4 0 1 4 0 0 0 0 0 0 3 4
+2083 1 512 Sales 1 male 45 4 4 2 3 Ohio 4 35706 36060 0 0 1 1.68 . 38 20 24 1.19 545 12 19083 2 Adams TX 1 1-2 2 0 4 3 2 1 0 3 0 1 3 0 4 4 1 4 0 3 0
+2084 0 616 Nurse 1 male 20 3 1 0 3 Ohio 1 36836 43356 1 0 1 1.02 . 42 8 22 1.51 25 120 19084 29 Clark TX 1 0 3 1 1 0 0 3 0 0 4 4 1 2 4 4 3 4 0 2 0
+2085 0 627 Clerk 0 male 31 3 1 2 3 Ohio 2 35092 117487 1 0 1 9.56 3 32 32 22 1.41 280 375 19085 17 Clark IA 1 3+ 0 1 0 2 1 4 1 4 0 3 1 0 3 4 1 1 2 2 1
+2086 0 501 Nurse 1 female 34 1 3 2 0 Iowa 4 17390 119352 0 0 0 11.84 2 40 23 20 3.47 68 182 19086 13 Clark TX 0 3+ 0 0 2 0 2 0 1 2 0 3 0 1 2 4 1 4 2 0 2
+2087 1 537 Teacher 0 male 29 1 1 0 0 Ohio 3 26181 70911 1 0 0 8.29 1 10 17 22 4.17 373 133 19087 27 Adams OH 0 3+ 0 0 4 0 4 4 0 4 4 3 4 0 0 1 1 0 4 4 3
+2088 1 536 Sales 0 female 26 1 2 0 3 Texas 4 26788 57384 1 0 1 6.92 3 50 10 12 1.53 502 59 19088 5 Clark TX 1 0 4 2 0 1 1 2 2 0 2 0 0 0 3 1 0 2 2 1 2
+2089 1 577 Teacher 1 female 45 5 4 1 3 Ohio 2 21764 77197 0 1 1 6.61 3 54 38 22 1.02 716 332 19089 13 Clark IA 1 1-2 3 0 0 3 0 0 4 4 1 0 1 1 1 1 1 2 0 0 0
+2090 1 576 Sales 1 male 30 1 4 1 0 Iowa 4 28824 126957 1 0 0 5.75 2 58 26 21 1.2 527 34 19090 14 Clark OH 0 0 0 4 3 4 0 0 0 1 2 3 2 0 3 2 0 2 2 3 4
+2091 0 506 Sales 0 female 39 3 1 3 3 Iowa 3 26205 73191 1 0 0 8.37 5 37 30 14 5.41 739 178 19091 14 Adams TX 1 3+ 3 4 2 4 2 1 2 1 1 1 0 4 0 0 2 3 0 1 4
+2092 0 554 Nurse 1 female 42 2 3 1 1 Iowa 1 43751 82653 1 1 0 1.79 1 21 31 17 1.81 336 379 19092 7 Brown TX 0 3+ 2 3 0 0 0 2 3 3 0 3 3 0 1 0 2 4 3 3 4
+2093 1 557 Teacher 0 male 36 4 2 0 2 Texas 1 39599 49534 1 1 0 9.76 1 34 5 13 2.7 41 213 19093 21 Brown TX 1 0 0 1 0 4 2 0 3 2 0 1 1 1 1 4 0 0 0 2 3
+2094 1 626 Teacher 0 male 38 2 3 3 0 Ohio 1 31015 35047 0 1 0 7.25 1 36 8 15 1.4 886 83 19094 21 Clark OH 1 3+ 3 0 0 4 1 1 4 2 0 3 0 0 3 2 1 0 2 2 0
+2095 1 613 Teacher 0 female 35 2 4 1 3 Iowa 4 28540 46335 0 1 0 8.82 . 37 5 12 3.7 360 177 19095 2 Brown OH 0 0 3 0 3 4 0 0 3 4 3 2 0 1 0 0 4 2 4 0 0
+2096 1 577 Clerk 1 female 40 3 4 1 2 Iowa 3 17481 31100 0 1 1 10.11 5 52 5 25 1.93 528 21 19096 10 Clark TX 1 0 0 0 0 0 0 2 3 1 1 1 0 3 0 3 4 0 0 2 0
+2097 0 510 Clerk 0 female 38 4 4 3 2 Ohio 4 44184 59259 1 0 0 8.23 2 13 14 20 3.46 643 316 19097 2 Brown TX 0 3+ 2 0 2 0 3 4 2 0 3 0 2 4 1 2 0 2 1 2 3
+2098 1 550 Teacher 1 male 45 3 1 0 3 Iowa 1 41736 126461 1 0 1 6.49 0 50 14 27 5.5 849 140 19098 40 Adams OH 0 3+ 0 1 4 4 2 0 2 1 0 0 1 2 3 1 1 0 2 4 0
+2099 0 484 Sales 1 female 31 5 2 3 2 Ohio 3 34761 90997 0 1 1 2.22 3 45 35 21 0.77 489 82 19099 19 Adams OH 1 0 2 3 0 3 0 3 0 0 3 0 0 1 1 1 0 1 2 3 1
+2100 1 514 Nurse 0 female 38 1 3 2 3 Iowa 4 34564 39572 1 1 1 5.98 1 34 13 27 1.49 289 347 19100 10 Adams OH 0 3+ 4 0 1 1 2 0 2 2 0 0 0 0 0 3 3 0 2 0 3
+;
+run;
+
+data cy.cus_eda_group ;
+set cy.cus_behaviors;
+
+if missing(RETURN) then RETURN_GROUP="No Return                           ";
+else if RETURN eq 0 then RETURN_GROUP="Return 0 Item";
+else if 1=<RETURN=<3 then RETURN_GROUP="Return 1-3 Items";
+else RETURN_GROUP="Return more than 3 Items";
+
+if DAYS_BECUS<=520 then DAYS_BECUS_GROUP="Less than 520 days                           ";
+else if 520<DAYS_BECUS<580 then DAYS_BECUS_GROUP="520-580 days";
+else DAYS_BECUS_GROUP="More than 580 days";
+
+if INCOME<22700 then INCOME_GROUP="Less than 22700                          ";
+else if 22700<=INCOME<27000 then INCOME_GROUP="22700-27000";
+else if 27000<=INCOME<31800 then INCOME_GROUP="27000-31800";
+else if 31800<=INCOME<39000 then INCOME_GROUP="31800-39000";
+else INCOME_GROUP="More than 39000";
+
+if HOMEVAL<40440 then HOMEVAL_GROUP="Less than 40440                          ";
+else if 40440<=HOMEVAL<54360 then HOMEVAL_GROUP="40440-54360";
+else if 54360<=HOMEVAL<69120 then HOMEVAL_GROUP="54360-69120";
+else if 69120<=HOMEVAL<111240 then HOMEVAL_GROUP="69120-111240";
+else HOMEVAL_GROUP="More than 111240";
+
+if TRAVTIME<=17 then TRAVTIME_GROUP="Less than 17 days                           ";
+else if 17<TRAVTIME<21 then TRAVTIME_GROUP="17-21 days";
+else TRAVTIME_GROUP="More than 21 days";
+
+if FREQUENT<1.08 then FREQUENT_SCORE="1                          ";
+else if 1.08<=FREQUENT<1.74 then FREQUENT_SCORE="2";
+else if 1.74<=FREQUENT<2.60 then FREQUENT_SCORE="3";
+else if 2.60<=FREQUENT<4.37 then FREQUENT_SCORE="4";
+else FREQUENT_SCORE="5";
+
+if AMOUNT<45.17 then AMOUNT_SCORE="1                          ";
+else if 45.17<=AMOUNT<148.79 then AMOUNT_SCORE="2";
+else if 148.79<=AMOUNT<324.15 then AMOUNT_SCORE="3";
+else if 324.15<=AMOUNT<697.46 then AMOUNT_SCORE="4";
+else AMOUNT_SCORE="5";
+
+if RECENCY<26 then RECENCY_SCORE="5                             ";
+else if 26<=RECENCY<78 then RECENCY_SCORE="4";
+else if 78<=RECENCY<182 then RECENCY_SCORE="3";
+else if 182<=RECENCY<316 then RECENCY_SCORE="2";
+else RECENCY_SCORE="1";
+
+if VALRATIO<=2.36 then VALRATIO_GROUP="Less than 2.36                           ";
+else if 2.36<VALRATIO<8.75 then VALRATIO_GROUP="2.36-8.75";
+else VALRATIO_GROUP="More than 8.75";
+
+if AGE<26 then AGE_GROUP="Less than 26 years old                          ";
+else if 26<=AGE<29 then AGE_GROUP="26-29 years old";
+else if 29<=AGE<32 then AGE_GROUP="29-32 years old";
+else if 32<=AGE<36 then AGE_GROUP="32-36 years old";
+else AGE_GROUP="More than 36 years old";
+
+if PROMO7<23 then PROMO7_GROUP="Low level                          ";
+else if 23<=PROMO7<44 then PROMO7_GROUP="Middle level";
+else PROMO7_GROUP="High level";
+
+if PROMO13<10 then PROMO13_GROUP="Low level                          ";
+else if 10<=PROMO13<30 then PROMO13_GROUP="Middle level";
+else PROMO13_GROUP="High level";
+
+if APPAREL EQ 0 then APPAREL_GROUP="No orders                          ";
+else if 1<=APPAREL<=2 then APPAREL_GROUP="1-2 orders";
+else APPAREL_GROUP="3+ orders";
+
+if BLANKETS EQ 0 then BLANKETS_GROUP="No orders                          ";
+else if 1<=BLANKETS<=2 then BLANKETS_GROUP="1-2 orders";
+else BLANKETS_GROUP="3+ orders";
+
+if COATS EQ 0 then COATS_GROUP="No orders                          ";
+else if 1<=COATS<=2 then COATS_GROUP="1-2 orders";
+else COATS_GROUP="3+ orders";
+
+if DINING EQ 0 then DINING_GROUP="No orders                          ";
+else if 1<=DINING<=2 then DINING_GROUP="1-2 orders";
+else DINING_GROUP="3+ orders";
+
+if DISHES EQ 0 then DISHES_GROUP="No orders                          ";
+else if 1<=DISHES<2 then DISHES_GROUP="one orders";
+else DISHES_GROUP="2+ orders";
+
+if DOMESTIC EQ 0 then DOMESTIC_GROUP="No orders                          ";
+else if 1<=DOMESTIC<=2 then DOMESTIC_GROUP="1-2 orders";
+else DOMESTIC_GROUP="3+ orders";
+
+if FLATWARE EQ 0 then FLATWARE_GROUP="No orders                          ";
+else if 1<=FLATWARE<2 then FLATWARE_GROUP="one orders";
+else FLATWARE_GROUP="2+ orders";
+
+if HHAPPAR EQ 0 then HHAPPAR_GROUP="No orders                          ";
+else if 1<=HHAPPAR<=2 then HHAPPAR_GROUP="1-2 orders";
+else HHAPPAR_GROUP="3+ orders";
+
+if HOMEACC EQ 0 then HOMEACC_GROUP="No orders                          ";
+else if 1<=HOMEACC<2 then HOMEACC_GROUP="one orders";
+else HOMEACC_GROUP="2+ orders";
+
+if JEWELRY EQ 0 then JEWELRY_GROUP="No orders                          ";
+else if 1<=JEWELRY<2 then JEWELRY_GROUP="one orders";
+else JEWELRY_GROUP="2+ orders";
+
+if KITCHEN EQ 0 then KITCHEN_GROUP="No orders                          ";
+else if 1<=KITCHEN<2 then KITCHEN_GROUP="one orders";
+else KITCHEN_GROUP="2+ orders";
+
+if LAMPS EQ 0 then LAMPS_GROUP="No orders                          ";
+else if 1<=LAMPS<2 then LAMPS_GROUP="one orders";
+else LAMPS_GROUP="2+ orders";
+
+if LEISURE EQ 0 then LEISURE_GROUP="No orders                          ";
+else if 1<=LEISURE<2 then LEISURE_GROUP="one orders";
+else LEISURE_GROUP="2+ orders";
+
+if LINENS EQ 0 then LINENS_GROUP="No orders                          ";
+else if 1<=LINENS<2 then LINENS_GROUP="one orders";
+else LINENS_GROUP="2+ orders";
+
+if MENSWARE EQ 0 then MENSWARE_GROUP="No orders                          ";
+else if 1<=MENSWARE<2 then MENSWARE_GROUP="one orders";
+else MENSWARE_GROUP="2+ orders";
+
+if OUTDOOR EQ 0 then OUTDOOR_GROUP="No orders                          ";
+else if 1<=OUTDOOR<2 then OUTDOOR_GROUP="one orders";
+else OUTDOOR_GROUP="2+ orders";
+
+if TOWELS EQ 0 then TOWELS_GROUP="No orders                          ";
+else if 1<=TOWELS<=2 then TOWELS_GROUP="1-2 orders";
+else TOWELS_GROUP="3+ orders";
+
+if WAPPAR EQ 0 then WAPPAR_GROUP="No orders                          ";
+else if 1<=WAPPAR<=2 then WAPPAR_GROUP="1-2 orders";
+else WAPPAR_GROUP="3+ orders";
+
+if WCOAT EQ 0 then WCOAT_GROUP="No orders                          ";
+else if 1<=WCOAT<=2 then WCOAT_GROUP="1-2 orders";
+else WCOAT_GROUP="3+ orders";
+
+run;
+
+
+DATA CY.CUS_FOR_LOG_MODEL(DROP=ACCTNUM CUSTDATE JOB NUMKIDS 
+                  STATENAME COUNTYNUM COUNTY STATECOD DINING
+                  FREQUENT AMOUNT RECENCY DOMESTIC RETURN APPAREL LEISURE KITCHEN 
+                  LUXURY MENSWARE FLATWARE DISHES HOMEACC LAMPS LINENS
+                  BLANKETS TOWELS OUTDOOR COATS WCOAT WAPPAR HHAPPAR JEWELRY);
+SET CY.CUS_EDA_GROUP;
+RUN;
+
+
+DATA TRAINING;
+ SET CY.CUS_FOR_LOG_MODEL;
+RUN;
+
+ODS GRAPHICS ON;
+TITLE "USING A COMBINATION OF CONTINUOUS AND CATEGORICAL VARIABLES";
+PROC LOGISTIC DATA = TRAINING plots(only) =(roc oddsratio);
+     CLASS AMOUNT_SCORE(PARAM =REF REF ="5")
+           FREQUENT_SCORE (PARAM=REF REF ="5")
+           RECENCY_SCORE (PARAM=REF REF ="5")
+		   TELIND(PARAM=REF REF ="1")
+           PROMO7_GROUP(PARAM=REF REF ="High level")
+		   PROMO13_GROUP(PARAM=REF REF ="High level")
+		   RETURN_GROUP(PARAM=REF REF ="No Return")
+		   VALRATIO_GROUP(PARAM=REF REF ="More than 8.75")
+		   RACE(PARAM=REF REF ="5")
+           NUMKID_BIN(PARAM=REF REF ="3+")
+		   MARITAL(PARAM=REF REF ="0")
+           SEX(PARAM=REF REF ="female")
+		   APRTMNT(PARAM=REF REF ="0")
+          ;
+      MODEL PURCHASE (EVENT="1") = DAYS_BECUS MARITAL SEX 
+                                   AGE RACE  NUMKID_BIN INCOME HOMEVAL 
+                                   TELIND VALRATIO APRTMNT 
+                                   RETURN_GROUP FREQUENT_SCORE AMOUNT_SCORE RECENCY_SCORE 
+                                   PROMO7_GROUP PROMO13_GROUP/CLODDS =PL;
+	  UNITS INCOME=1 VALRATIO=1 DAYS_BECUS=1 HOMEVAL=1 AGE=1; 
+
+RUN;
+QUIT;
+TITLE;

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_logistic_purchase",
+  "source_file": "Customer Purchasing Behavior Analysis.sas",
+  "source_blob_sha": "22116894b9e4de3fb461151ca41d38e6f16dcd39",
+  "source_commit": "ee8a205cd077a17e17b4569b6023b56899f365ab",
+  "notes": "Grouping DATA step plus the PROC LOGISTIC purchase model on 100 mock rows; the random PROC SURVEYSELECT train/test split was replaced by TRAINING = all mock rows so the capture is reproducible"
+}
