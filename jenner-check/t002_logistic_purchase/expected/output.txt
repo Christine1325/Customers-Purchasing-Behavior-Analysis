@@ -1,0 +1,242 @@
+                              USING A COMBINATION OF CONTINUOUS AND CATEGORICAL VARIABLES                              1
+                                                                                   08:17 Sunday, December 13, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.TRAINING   
+                                      Response Variable          PURCHASE        
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile            
+                                          Probability modeled is PURCHASE='1'   
+
+                                        Ordered Value  PURCHASE  Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      45
+                                                    2  1                      55
+
+                                                Class Level Information                             
+
+                                                                         Design Variables
+                    Class           Value                                                           
+                    --------------  ------------------------  --------  --------  --------  --------
+                    AMOUNT_SCORE    1                                1         0         0         0
+                                    2                                0         1         0         0
+                                    3                                0         0         1         0
+                                    4                                0         0         0         1
+                                    5                                0         0         0         0
+                    FREQUENT_SCORE  1                                1         0         0         0
+                                    2                                0         1         0         0
+                                    3                                0         0         1         0
+                                    4                                0         0         0         1
+                                    5                                0         0         0         0
+                    RECENCY_SCORE   1                                1         0         0         0
+                                    2                                0         1         0         0
+                                    3                                0         0         1         0
+                                    4                                0         0         0         1
+                                    5                                0         0         0         0
+                    TELIND          0                                1                              
+                                    1                                0                              
+                    PROMO7_GROUP    High level                       0         0                    
+                                    Low level                        1         0                    
+                                    Middle level                     0         1                    
+                    PROMO13_GROUP   High level                       0         0                    
+                                    Low level                        1         0                    
+                                    Middle level                     0         1                    
+                    RETURN_GROUP    No Return                        0         0         0          
+                                    Return 0 Item                    1         0         0          
+                                    Return 1-3 Items                 0         1         0          
+                                    Return more than 3 Items         0         0         1          
+                    VALRATIO_GROUP  2.36-8.75                        1         0                    
+                                    Less than 2.36                   0         1                    
+                                    More than 8.75                   0         0                    
+                    RACE            1                                1         0         0         0
+                                    2                                0         1         0         0
+                                    3                                0         0         1         0
+                                    4                                0         0         0         1
+                                    5                                0         0         0         0
+                    NUMKID_BIN      0                                1         0                    
+                                    1-2                              0         1                    
+                                    3+                               0         0                    
+                    MARITAL         0                                0                              
+                                    1                                1                              
+                    SEX             female                           0                              
+                                    male                             1                              
+                    APRTMNT         0                                0                              
+                                    1                                1                              
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               139.628                   176.226
+                                  SC                142.233                   267.407
+                                  -2 Log L          137.628                   106.226
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     31.4021        34      0.5956
+                                   Score                26.7807        34      0.8062
+                                   Wald                 19.3668        34      0.9792
+
+                                              Type 3 Analysis of Effects              
+
+                                 Effect                DF  Wald Chi-Square  Pr > ChiSq
+                                 --------------  --------  ---------------  ----------
+                                 DAYS_BECUS             1           0.0233      0.8787
+                                 MARITAL                1           1.8698      0.1715
+                                 SEX                    1           0.2157      0.6424
+                                 AGE                    1           0.2030      0.6523
+                                 RACE                   4           4.5008      0.3425
+                                 NUMKID_BIN             2           2.1390      0.3432
+                                 INCOME                 1           1.6486      0.1992
+                                 HOMEVAL                1           0.0099      0.9207
+                                 TELIND                 1           0.5479      0.4592
+                                 VALRATIO               1           4.7740      0.0289
+                                 APRTMNT                1           4.0582      0.0440
+                                 RETURN_GROUP           3           4.2578      0.2349
+                                 FREQUENT_SCORE         4           1.8696      0.7597
+                                 AMOUNT_SCORE           4           6.4606      0.1673
+                                 RECENCY_SCORE          4           2.5661      0.6328
+                                 PROMO7_GROUP           2           0.1211      0.9412
+                                 PROMO13_GROUP          2           2.0085      0.3663
+
+                                       Analysis of Maximum Likelihood Estimates                                 
+
+       Parameter                                       DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+       --------------  ------------------------  --------  --------  --------------  ---------------  ----------
+       Intercept                                        1   -0.1594          4.1252           0.0015      0.9692
+       DAYS_BECUS                                       1  -9.77E-4         0.00640           0.0233      0.8787
+       MARITAL         1                                1    0.7811          0.5712           1.8698      0.1715
+       SEX             male                             1    0.2700          0.5814           0.2157      0.6424
+       AGE                                              1   -0.0154          0.0341           0.2030      0.6523
+       RACE            1                                1    2.1005          1.0207           4.2351      0.0396
+       RACE            2                                1    1.2873          0.9768           1.7368      0.1875
+       RACE            3                                1    0.6524          1.1312           0.3326      0.5641
+       RACE            4                                1    1.3074          1.0146           1.6605      0.1975
+       NUMKID_BIN      0                                1    1.1307          0.7938           2.0290      0.1543
+       NUMKID_BIN      1-2                              1    0.4453          0.7987           0.3109      0.5771
+       INCOME                                           1   4.68E-5        3.645E-5           1.6486      0.1992
+       HOMEVAL                                          1  -9.56E-7        9.603E-6           0.0099      0.9207
+       TELIND          0                                1   -0.4380          0.5918           0.5479      0.4592
+       VALRATIO                                         1    0.2170          0.0993           4.7740      0.0289
+       APRTMNT         1                                1   -1.5255          0.7573           4.0582      0.0440
+       RETURN_GROUP    Return 0 Item                    1    0.3042          1.1660           0.0681      0.7942
+       RETURN_GROUP    Return 1-3 Items                 1    0.2793          0.8028           0.1210      0.7279
+       RETURN_GROUP    Return more than 3 Items         1   -1.5126          1.0029           2.2748      0.1315
+       FREQUENT_SCORE  1                                1   -1.0853          1.1882           0.8343      0.3610
+       FREQUENT_SCORE  2                                1    0.0869          0.9567           0.0083      0.9276
+       FREQUENT_SCORE  3                                1    0.0900          0.9651           0.0087      0.9257
+       FREQUENT_SCORE  4                                1   -0.6938          0.9320           0.5542      0.4566
+       AMOUNT_SCORE    1                                1   -0.9929          1.9683           0.2545      0.6139
+       AMOUNT_SCORE    2                                1   -1.3021          1.3135           0.9827      0.3215
+       AMOUNT_SCORE    3                                1   -1.6422          0.9317           3.1069      0.0780
+       AMOUNT_SCORE    4                                1   -2.1954          0.8781           6.2504      0.0124
+       RECENCY_SCORE   1                                1   -0.5346          1.5346           0.1213      0.7276
+       RECENCY_SCORE   2                                1   -1.0659          1.4672           0.5278      0.4675
+       RECENCY_SCORE   3                                1    0.1629          1.3398           0.0148      0.9032
+       RECENCY_SCORE   4                                1   -0.5672          1.5594           0.1323      0.7161
+       PROMO7_GROUP    Low level                        1   -0.0450          0.7602           0.0035      0.9528
+       PROMO7_GROUP    Middle level                     1    0.2079          0.6989           0.0885      0.7661
+       PROMO13_GROUP   Low level                        1   -1.3772          1.0613           1.6838      0.1944
+       PROMO13_GROUP   Middle level                     1   -0.1115          0.7465           0.0223      0.8812
+
+                                                  Odds Ratio Estimates                                     
+
+                                                                                 95% Wald Confidence Limits
+             Effect                                              Point Estimate                            
+             --------------------------------------------------  --------------  ------------  ------------
+             DAYS_BECUS                                                   0.999         0.987         1.012
+             MARITAL 1 vs 0                                               2.184         0.713         6.690
+             SEX male vs female                                           1.310         0.419         4.094
+             AGE                                                          0.985         0.921         1.053
+             RACE 1 vs 5                                                  8.170         1.105        60.401
+             RACE 2 vs 5                                                  3.623         0.534        24.574
+             RACE 3 vs 5                                                  1.920         0.209        17.629
+             RACE 4 vs 5                                                  3.697         0.506        27.005
+             NUMKID_BIN 0 vs 3+                                           3.098         0.654        14.681
+             NUMKID_BIN 1-2 vs 3+                                         1.561         0.326         7.469
+             INCOME                                                       1.000         1.000         1.000
+             HOMEVAL                                                      1.000         1.000         1.000
+             TELIND 0 vs 1                                                0.645         0.202         2.058
+             VALRATIO                                                     1.242         1.023         1.509
+             APRTMNT 1 vs 0                                               0.218         0.049         0.960
+             RETURN_GROUP Return 0 Item vs No Return                      1.355         0.138        13.322
+             RETURN_GROUP Return 1-3 Items vs No Return                   1.322         0.274         6.377
+             RETURN_GROUP Return more than 3 Items vs No Return           0.220         0.031         1.573
+             FREQUENT_SCORE 1 vs 5                                        0.338         0.033         3.468
+             FREQUENT_SCORE 2 vs 5                                        1.091         0.167         7.115
+             FREQUENT_SCORE 3 vs 5                                        1.094         0.165         7.254
+             FREQUENT_SCORE 4 vs 5                                        0.500         0.080         3.104
+             AMOUNT_SCORE 1 vs 5                                          0.370         0.008        17.548
+             AMOUNT_SCORE 2 vs 5                                          0.272         0.021         3.569
+             AMOUNT_SCORE 3 vs 5                                          0.194         0.031         1.202
+             AMOUNT_SCORE 4 vs 5                                          0.111         0.020         0.622
+             RECENCY_SCORE 1 vs 5                                         0.586         0.029        11.861
+             RECENCY_SCORE 2 vs 5                                         0.344         0.019         6.109
+             RECENCY_SCORE 3 vs 5                                         1.177         0.085        16.263
+             RECENCY_SCORE 4 vs 5                                         0.567         0.027        12.052
+             PROMO7_GROUP Low level vs High level                         0.956         0.215         4.242
+             PROMO7_GROUP Middle level vs High level                      1.231         0.313         4.844
+             PROMO13_GROUP Low level vs High level                        0.252         0.032         2.020
+             PROMO13_GROUP Middle level vs High level                     0.894         0.207         3.863
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      83.4  Somers' D     0.668
+                             Percent Discordant      16.6  Gamma         0.668
+                             Percent Tied             0.0  Tau-a         0.334
+                             Pairs                   2475  c             0.834
+
+                           Odds Ratio Estimates and Profile-Likelihood Confidence Intervals               
+
+                                                                                     95% Confidence Limits
+             Effect                                                  Unit  Estimate                       
+             --------------------------------------------------  --------  --------  ----------  ---------
+             DAYS_BECUS                                            1.0000     0.999           .          .
+             MARITAL 1 vs 0                                        1.0000     2.184           .          .
+             SEX male vs female                                    1.0000     1.310           .          .
+             AGE                                                   1.0000     0.985           .          .
+             RACE 1 vs 5                                           1.0000     8.170           .          .
+             RACE 2 vs 5                                           1.0000     3.623           .          .
+             RACE 3 vs 5                                           1.0000     1.920           .          .
+             RACE 4 vs 5                                           1.0000     3.697           .          .
+             NUMKID_BIN 0 vs 3+                                    1.0000     3.098           .          .
+             NUMKID_BIN 1-2 vs 3+                                  1.0000     1.561           .          .
+             INCOME                                                1.0000     1.000           .          .
+             HOMEVAL                                               1.0000     1.000           .          .
+             TELIND 0 vs 1                                         1.0000     0.645           .          .
+             VALRATIO                                              1.0000     1.242           .          .
+             APRTMNT 1 vs 0                                        1.0000     0.218           .          .
+             RETURN_GROUP Return 0 Item vs No Return               1.0000     1.355           .          .
+             RETURN_GROUP Return 1-3 Items vs No Return            1.0000     1.322           .          .
+             RETURN_GROUP Return more than 3 Items vs No Return    1.0000     0.220           .          .
+             FREQUENT_SCORE 1 vs 5                                 1.0000     0.338           .          .
+             FREQUENT_SCORE 2 vs 5                                 1.0000     1.091           .          .
+             FREQUENT_SCORE 3 vs 5                                 1.0000     1.094           .          .
+             FREQUENT_SCORE 4 vs 5                                 1.0000     0.500           .          .
+             AMOUNT_SCORE 1 vs 5                                   1.0000     0.370           .          .
+             AMOUNT_SCORE 2 vs 5                                   1.0000     0.272           .          .
+             AMOUNT_SCORE 3 vs 5                                   1.0000     0.194           .          .
+             AMOUNT_SCORE 4 vs 5                                   1.0000     0.111           .          .
+             RECENCY_SCORE 1 vs 5                                  1.0000     0.586           .          .
+             RECENCY_SCORE 2 vs 5                                  1.0000     0.344           .          .
+             RECENCY_SCORE 3 vs 5                                  1.0000     1.177           .          .
+             RECENCY_SCORE 4 vs 5                                  1.0000     0.567           .          .
+             PROMO7_GROUP Low level vs High level                  1.0000     0.956           .          .
+             PROMO7_GROUP Middle level vs High level               1.0000     1.231           .          .
+             PROMO13_GROUP Low level vs High level                 1.0000     0.252           .          .
+             PROMO13_GROUP Middle level vs High level              1.0000     0.894           .          .
+

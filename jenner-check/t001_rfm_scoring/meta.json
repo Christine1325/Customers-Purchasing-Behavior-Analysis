@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_rfm_scoring",
+  "source_file": "Customer Purchasing Behavior Analysis.sas",
+  "source_blob_sha": "22116894b9e4de3fb461151ca41d38e6f16dcd39",
+  "source_commit": "ee8a205cd077a17e17b4569b6023b56899f365ab",
+  "notes": "Customer-behaviour binning/grouping DATA step and the RFM score SQL/sort/print, run on 40 mock rows (the source CSV is not in the repo); the duplicate STATENAME in the SELECT list was dropped to avoid a SAS duplicate-variable warning"
+}

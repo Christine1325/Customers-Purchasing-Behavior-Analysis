@@ -1,0 +1,242 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the script's cy library, pointed at the run's working folder */
+4          libname cy ".";
+NOTE: Library CY assigned path=..
+5
+6          data cy.cus_clus;
+7          input IDNUM PURCHASE AGE AMOUNT DAYS_BECUS RECENCY FREQUENT HOMEVAL INCOME VALRATIO promo13 promo7;
+8          datalines;
+99         ;
+100        run;
+
+NOTE: The data set CY.CUS_CLUS has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        PROC STANDARD DATA=CY.CUS_CLUS OUT=CLUSTVAR MEAN=0 STD=1;
+103        VAR AGE AMOUNT DAYS_BECUS RECENCY FREQUENT HOMEVAL INCOME VALRATIO promo13 promo7;
+104        RUN;
+
+NOTE: There were 90 observations read from the data set CY.CUS_CLUS.
+NOTE: The data set WORK.CLUSTVAR has 90 observations and 12 variables.
+NOTE: PROCEDURE STANDARD used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+105
+106        ODS GRAPHICS ON;
+NOTE: ODS Graphics is ON (format=SVG).
+107        %MACRO KMEAN(K);
+108        PROC FASTCLUS DATA=CLUSTVAR OUT=OUTDATA_&K. OUTSTAT=CLUSTSTAT_&K. MAXCLUSTERS= &K.
+109        MAXITER=300;
+110        VAR AGE AMOUNT DAYS_BECUS RECENCY FREQUENT HOMEVAL INCOME VALRATIO;
+111        RUN;
+112        %MEND;
+113
+114        %kmean(1);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+115        %kmean(2);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116        %kmean(3);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+117        %kmean(4);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+118        %kmean(5);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+119        %kmean(6);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+120        %kmean(7);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+121        %kmean(8);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+122        %kmean(9);
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+123
+124
+125        * extract r-square values from each cluster solution and then merge them to plot elbow curve;
+126        %MACRO EXT_RSQ(C);
+127        data clus&C.;
+128        set cluststat_&C.;
+129        nclust=&C.;
+130        if _type_='RSQ';
+131        keep nclust over_all;
+132        run;
+133        %MEND;
+134        %EXT_RSQ (1);
+
+NOTE: There were 14 observations read from the data set WORK.CLUSTSTAT_1.
+NOTE: The data set WORK.CLUS1 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+135        %EXT_RSQ (2);
+
+NOTE: There were 19 observations read from the data set WORK.CLUSTSTAT_2.
+NOTE: The data set WORK.CLUS2 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+136        %EXT_RSQ (3);
+
+NOTE: There were 24 observations read from the data set WORK.CLUSTSTAT_3.
+NOTE: The data set WORK.CLUS3 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+137        %EXT_RSQ (4);
+
+NOTE: There were 29 observations read from the data set WORK.CLUSTSTAT_4.
+NOTE: The data set WORK.CLUS4 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+138        %EXT_RSQ (5);
+
+NOTE: There were 34 observations read from the data set WORK.CLUSTSTAT_5.
+NOTE: The data set WORK.CLUS5 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+139        %EXT_RSQ (6);
+
+NOTE: There were 39 observations read from the data set WORK.CLUSTSTAT_6.
+NOTE: The data set WORK.CLUS6 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+140        %EXT_RSQ (7);
+
+NOTE: There were 44 observations read from the data set WORK.CLUSTSTAT_7.
+NOTE: The data set WORK.CLUS7 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+141        %EXT_RSQ (8);
+
+NOTE: There were 49 observations read from the data set WORK.CLUSTSTAT_8.
+NOTE: The data set WORK.CLUS8 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+142        %EXT_RSQ (9);
+
+NOTE: There were 54 observations read from the data set WORK.CLUSTSTAT_9.
+NOTE: The data set WORK.CLUS9 has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+143
+144        DATA CLUSTER_RSQ;
+145         SET CLUS1 CLUS2 CLUS3 CLUS4 CLUS5 CLUS6 CLUS7 CLUS8 CLUS9;
+146        RUN;
+
+NOTE: There were 1 observations read from the data set WORK.CLUS1.
+NOTE: There were 1 observations read from the data set WORK.CLUS2.
+NOTE: There were 1 observations read from the data set WORK.CLUS3.
+NOTE: There were 1 observations read from the data set WORK.CLUS4.
+NOTE: There were 1 observations read from the data set WORK.CLUS5.
+NOTE: There were 1 observations read from the data set WORK.CLUS6.
+NOTE: There were 1 observations read from the data set WORK.CLUS7.
+NOTE: There were 1 observations read from the data set WORK.CLUS8.
+NOTE: There were 1 observations read from the data set WORK.CLUS9.
+NOTE: The data set WORK.CLUSTER_RSQ has 9 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+147
+148        ** plot elbow curve using r-square values;
+149        symbol1 color=blue interpol=join;
+150        proc gplot data=CLUSTER_RSQ;
+151         plot over_all*nclust;
+152         run;
+153
+154
+155        * PLOT CLUSTERS FOR 3 CLUSTER SOLUTION;
+156        PROC CANDISC DATA=OUTDATA_3 OUT=CLUSTCAN_3;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+157        CLASS CLUSTER;
+158        VAR AGE AMOUNT DAYS_BECUS RECENCY FREQUENT HOMEVAL INCOME VALRATIO;
+159        RUN;
+NOTE: PROCEDURE CANDISC used (Total process time):
+      real time           0.14 seconds
+      cpu time            0.12 seconds
+      
+
+160
+161        title "PLOT CLUSTERS FOR 3 CLUSTER SOLUTION";
+162        PROC SGPLOT DATA=CLUSTCAN_3;
+163        SCATTER Y=CAN2 X=CAN1 / GROUP=CLUSTER;
+164        RUN;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.10 seconds
+      cpu time            0.10 seconds
+      
+
+165

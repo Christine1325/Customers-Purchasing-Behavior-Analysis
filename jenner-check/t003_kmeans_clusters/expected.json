@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-13T08:17:16.691712Z",
+  "_captured_run_id": "r_8a63e28cbd2f491cb0ef4e3d757e268e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set CY.CUS_CLUS has 90 observations and 12 variables.",
+    "NOTE: The data set WORK.CLUS1 has 1 observations and 2 variables.",
+    "NOTE: The data set WORK.CLUS2 has 1 observations and 2 variables.",
+    "NOTE: The data set WORK.CLUS3 has 1 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

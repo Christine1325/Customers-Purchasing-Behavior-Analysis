@@ -1,0 +1,134 @@
+                                                   The Jenner System               08:17 Sunday, December 13, 2026     1
+
+                                    DAYS_
+      Obs    PURCHASE    ACCTNUM    BECUS    JOB        MARITAL    SEX       AGE    RACE    EDLEVEL    NUMKIDS
+
+        1        0         1014      580     Teacher       1       male       40      2        1          1
+        2        0         1024      585     Nurse         1       female     32      1        4          0
+        3        0         1028      581     Clerk         1       male       41      3        4          0
+        4        0         1038      503     Clerk         0       male       20      5        2          2
+        5        1         1001      518     Sales         0       female     37      1        3          0
+        6        0         1016      604     Clerk         0       female     41      4        3          2
+        7        0         1029      517     Clerk         1       female     36      2        1          0
+        8        0         1020      503     Clerk         0       male       32      4        4          2
+        9        0         1021      640     Clerk         1       female     23      1        3          1
+       10        1         1022      488     Clerk         1       male       41      4        2          0
+       11        1         1025      518     Nurse         1       male       34      3        1          1
+       12        0         1027      594     Clerk         0       female     40      5        3          1
+       13        1         1036      600     Teacher       0       male       43      2        3          1
+       14        0         1002      575     Teacher       0       female     39      2        4          3
+       15        0         1006      615     Clerk         0       male       36      3        2          2
+       16        1         1007      639     Teacher       1       male       45      1        1          3
+       17        0         1008      591     Nurse         0       female     28      2        3          1
+       18        1         1009      507     Teacher       0       female     28      1        1          3
+       19        0         1012      531     Clerk         1       female     29      4        2          2
+       20        0         1019      522     Nurse         0       female     36      4        2          3
+       21        0         1031      560     Teacher       0       male       40      2        1          0
+       22        1         1035      591     Sales         0       male       25      2        1          2
+       23        1         1003      628     Sales         0       female     28      4        1          0
+       24        1         1004      539     Nurse         0       female     24      2        2          0
+       25        0         1011      588     Clerk         1       female     37      5        4          2
+       26        0         1015      640     Nurse         1       male       20      4        1          0
+       27        0         1018      543     Clerk         1       male       26      3        4          0
+       28        1         1023      595     Clerk         0       female     25      3        2          1
+       29        0         1030      623     Teacher       1       female     32      5        4          2
+       30        1         1033      637     Sales         1       male       21      2        4          1
+       31        1         1040      634     Clerk         0       female     30      2        3          0
+       32        1         1005      521     Teacher       1       female     23      1        2          0
+       33        1         1013      521     Teacher       0       male       36      3        2          2
+       34        0         1037      532     Nurse         0       female     21      1        3          3
+       35        1         1010      516     Clerk         0       male       27      1        4          3
+       36        1         1026      575     Clerk         1       female     34      2        2          1
+       37        1         1032      563     Sales         0       male       23      5        1          2
+       38        0         1034      623     Clerk         1       male       27      2        1          0
+       39        0         1039      575     Nurse         1       male       33      5        2          3
+       40        0         1017      607     Sales         1       female     25      1        4          3
+
+
+      Obs    NUMCARS    STATENAME    REGION    INCOME    HOMEVAL    APRTMNT    TELIND    TMKTORD    VALRATIO_GROUP
+
+        1       3         Texas         4       19897      67247       0          0         1       More than 8.75
+        2       0         Texas         2       39487      38238       1          1         1       2.36-8.75
+        3       2         Iowa          3       28568      84584       0          1         0       2.36-8.75
+        4       0         Ohio          3       31083      42542       1          0         1       2.36-8.75
+        5       1         Ohio          1       29209      84810       0          0         0       2.36-8.75
+        6       3         Texas         4       40138      45532       0          1         0       More than 8.75
+        7       3         Texas         2       24883      46600       0          1         1       Less than 2.36
+        8       0         Ohio          1       28932     122997       1          1         0       Less than 2.36
+        9       3         Texas         2       40902     108782       0          0         1       More than 8.75
+       10       2         Iowa          1       21724      94971       0          1         0       2.36-8.75
+       11       3         Ohio          2       28361      38484       0          1         1       Less than 2.36
+       12       0         Texas         3       19632      35788       0          1         0       2.36-8.75
+       13       3         Iowa          1       33520      52484       0          0         0       Less than 2.36
+       14       2         Texas         4       26848      69291       0          0         0       Less than 2.36
+       15       1         Iowa          3       35854      59234       0          0         1       More than 8.75
+       16       1         Texas         2       29218     113341       1          0         1       2.36-8.75
+       17       2         Texas         4       42334      47180       0          1         1       2.36-8.75
+       18       0         Ohio          4       25669     110285       0          1         1       2.36-8.75
+       19       2         Ohio          3       16210      32011       0          0         1       2.36-8.75
+       20       2         Texas         4       19574     101799       0          0         0       2.36-8.75
+       21       0         Ohio          2       44022      94470       1          0         0       Less than 2.36
+       22       1         Iowa          1       19039      73976       1          0         1       2.36-8.75
+       23       2         Iowa          4       24325     123929       1          1         0       More than 8.75
+       24       3         Iowa          2       23609      66953       0          0         1       2.36-8.75
+       25       0         Texas         1       41200     120204       0          1         0       2.36-8.75
+       26       0         Iowa          4       23263      39758       1          0         0       2.36-8.75
+       27       3         Iowa          2       38578      40561       0          1         1       2.36-8.75
+       28       3         Ohio          3       36772     125076       1          1         1       2.36-8.75
+       29       3         Texas         2       28950      81014       1          1         1       2.36-8.75
+       30       0         Ohio          1       15085     104333       1          1         0       2.36-8.75
+       31       1         Iowa          1       21403      80362       0          0         1       More than 8.75
+       32       2         Iowa          1       17304      57256       1          0         1       More than 8.75
+       33       0         Texas         2       20162      65263       1          0         1       2.36-8.75
+       34       0         Ohio          1       40951     129269       0          1         1       2.36-8.75
+       35       1         Iowa          2       20290     122579       1          1         1       2.36-8.75
+       36       1         Ohio          3       43972     105796       0          1         0       2.36-8.75
+       37       3         Iowa          1       23258     100215       1          1         1       2.36-8.75
+       38       0         Iowa          1       28303      54334       0          0         0       More than 8.75
+       39       1         Texas         2       32417     107868       0          1         1       2.36-8.75
+       40       3         Texas         2       28637      75083       1          1         0       More than 8.75
+
+                                         PROMO13_        FREQUENCY_    RECENCY_    MONETARY_     RFM_
+      Obs    VALRATIO    PROMO7_GROUP    GROUP              SCORE        SCORE       SCORE      SCORE
+
+        1       8.94     Low level       High level           4            5           5         4.67
+        2       4.35     Low level       Middle level         5            5           3         4.33
+        3       4.99     Middle level    Low level            5            4           4         4.33
+        4       7.31     Middle level    Middle level         5            3           5         4.33
+        5       6.84     High level      Middle level         4            4           4         4.00
+        6      11.27     Middle level    High level           5            3           4         4.00
+        7       1.11     Middle level    Middle level         4            3           5         4.00
+        8       1.34     Middle level    High level           5            3           3         3.67
+        9      11.96     Middle level    Middle level         4            3           4         3.67
+       10       3.15     Middle level    Middle level         5            2           4         3.67
+       11       2.35     Low level       Low level            4            4           3         3.67
+       12       7.39     Middle level    Low level            4            3           4         3.67
+       13       1.79     Low level       Middle level         4            5           2         3.67
+       14       1.44     Middle level    High level           5            2           3         3.33
+       15       9.01     Low level       High level           3            5           2         3.33
+       16       5.83     Low level       Middle level         5            3           2         3.33
+       17       8.12     Middle level    High level           4            2           4         3.33
+       18       6.34     Middle level    Middle level         5            2           3         3.33
+       19       3.33     Low level       High level           4            2           4         3.33
+       20       2.51     Low level       Middle level         3            2           5         3.33
+       21       1.25     High level      Middle level         3            3           4         3.33
+       22       7.81     Middle level    High level           3            4           3         3.33
+       23      11.32     Low level       Middle level         1            3           5         3.00
+       24       6.65     High level      Middle level         4            1           4         3.00
+       25       3.59     High level      Middle level         1            3           5         3.00
+       26       3.15     Middle level    High level           1            3           5         3.00
+       27       7.57     High level      Middle level         1            4           4         3.00
+       28       5.59     Low level       Middle level         1            4           4         3.00
+       29       2.56     High level      High level           3            1           5         3.00
+       30       6.52     Middle level    High level           3            3           3         3.00
+       31       8.93     Middle level    Middle level         4            3           2         3.00
+       32      11.49     Middle level    High level           2            2           4         2.67
+       33       4.69     High level      Middle level         1            3           4         2.67
+       34       4.37     Low level       Middle level         5            1           2         2.67
+       35       5.34     Middle level    Middle level         1            2           4         2.33
+       36       5.05     Middle level    High level           4            1           2         2.33
+       37       4.82     High level      Middle level         3            2           2         2.33
+       38      10.99     Low level       High level           2            2           3         2.33
+       39       6.50     High level      High level           2            1           4         2.33
+       40      10.16     Middle level    Middle level         2            1           3         2.00
+

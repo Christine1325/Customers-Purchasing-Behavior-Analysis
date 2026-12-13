@@ -1,0 +1,231 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the script's cy library, pointed at the run's working folder */
+4          libname cy ".";
+NOTE: Library CY assigned path=..
+5
+6          data cy.cus_behaviors;
+7          length JOB $ 10 SEX $ 8 STATENAME $ 8;
+8          input ACCTNUM PURCHASE DAYS_BECUS JOB $ MARITAL SEX $ AGE RACE EDLEVEL NUMKIDS NUMCARS STATENAME $ REGION INCOME HOMEVAL APRTMNT TELIND TMKTORD VALRATIO RETURN PROMO7 PROMO13 TRAVTIME FREQUENT AMOUNT RECENCY APPAREL BLANKETS COATS DINING DISHES DOMESTIC FLATWARE HHAPPAR HOMEACC JEWELRY KITCHEN LAMPS LEISURE LINENS MENSWARE OUTDOOR TOWELS WAPPAR WCOAT;
+9          datalines;
+50         ;
+51         run;
+
+NOTE: The data set CY.CUS_BEHAVIORS has 40 observations and 45 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+52
+53         data cy.cus_eda_group ;
+54         set cy.cus_behaviors;
+55
+56         if missing(RETURN) then RETURN_GROUP="No Return                           ";
+57         else if RETURN eq 0 then RETURN_GROUP="Return 0 Item";
+58         else if 1=<RETURN=<3 then RETURN_GROUP="Return 1-3 Items";
+59         else RETURN_GROUP="Return more than 3 Items";
+60
+61         if DAYS_BECUS<=520 then DAYS_BECUS_GROUP="Less than 520 days                           ";
+62         else if 520<DAYS_BECUS<580 then DAYS_BECUS_GROUP="520-580 days";
+63         else DAYS_BECUS_GROUP="More than 580 days";
+64
+65         if INCOME<22700 then INCOME_GROUP="Less than 22700                          ";
+66         else if 22700<=INCOME<27000 then INCOME_GROUP="22700-27000";
+67         else if 27000<=INCOME<31800 then INCOME_GROUP="27000-31800";
+68         else if 31800<=INCOME<39000 then INCOME_GROUP="31800-39000";
+69         else INCOME_GROUP="More than 39000";
+70
+71         if HOMEVAL<40440 then HOMEVAL_GROUP="Less than 40440                          ";
+72         else if 40440<=HOMEVAL<54360 then HOMEVAL_GROUP="40440-54360";
+73         else if 54360<=HOMEVAL<69120 then HOMEVAL_GROUP="54360-69120";
+74         else if 69120<=HOMEVAL<111240 then HOMEVAL_GROUP="69120-111240";
+75         else HOMEVAL_GROUP="More than 111240";
+76
+77         if TRAVTIME<=17 then TRAVTIME_GROUP="Less than 17 days                           ";
+78         else if 17<TRAVTIME<21 then TRAVTIME_GROUP="17-21 days";
+79         else TRAVTIME_GROUP="More than 21 days";
+80
+81         if FREQUENT<1.08 then FREQUENT_SCORE="1                          ";
+82         else if 1.08<=FREQUENT<1.74 then FREQUENT_SCORE="2";
+83         else if 1.74<=FREQUENT<2.60 then FREQUENT_SCORE="3";
+84         else if 2.60<=FREQUENT<4.37 then FREQUENT_SCORE="4";
+85         else FREQUENT_SCORE="5";
+86
+87         if AMOUNT<45.17 then AMOUNT_SCORE="1                          ";
+88         else if 45.17<=AMOUNT<148.79 then AMOUNT_SCORE="2";
+89         else if 148.79<=AMOUNT<324.15 then AMOUNT_SCORE="3";
+90         else if 324.15<=AMOUNT<697.46 then AMOUNT_SCORE="4";
+91         else AMOUNT_SCORE="5";
+92
+93         if RECENCY<26 then RECENCY_SCORE="5                             ";
+94         else if 26<=RECENCY<78 then RECENCY_SCORE="4";
+95         else if 78<=RECENCY<182 then RECENCY_SCORE="3";
+96         else if 182<=RECENCY<316 then RECENCY_SCORE="2";
+97         else RECENCY_SCORE="1";
+98
+99         if VALRATIO<=2.36 then VALRATIO_GROUP="Less than 2.36                           ";
+100        else if 2.36<VALRATIO<8.75 then VALRATIO_GROUP="2.36-8.75";
+101        else VALRATIO_GROUP="More than 8.75";
+102
+103        if AGE<26 then AGE_GROUP="Less than 26 years old                          ";
+104        else if 26<=AGE<29 then AGE_GROUP="26-29 years old";
+105        else if 29<=AGE<32 then AGE_GROUP="29-32 years old";
+106        else if 32<=AGE<36 then AGE_GROUP="32-36 years old";
+107        else AGE_GROUP="More than 36 years old";
+108
+109        if PROMO7<23 then PROMO7_GROUP="Low level                          ";
+110        else if 23<=PROMO7<44 then PROMO7_GROUP="Middle level";
+111        else PROMO7_GROUP="High level";
+112
+113        if PROMO13<10 then PROMO13_GROUP="Low level                          ";
+114        else if 10<=PROMO13<30 then PROMO13_GROUP="Middle level";
+115        else PROMO13_GROUP="High level";
+116
+117        if APPAREL EQ 0 then APPAREL_GROUP="No orders                          ";
+118        else if 1<=APPAREL<=2 then APPAREL_GROUP="1-2 orders";
+119        else APPAREL_GROUP="3+ orders";
+120
+121        if BLANKETS EQ 0 then BLANKETS_GROUP="No orders                          ";
+122        else if 1<=BLANKETS<=2 then BLANKETS_GROUP="1-2 orders";
+123        else BLANKETS_GROUP="3+ orders";
+124
+125        if COATS EQ 0 then COATS_GROUP="No orders                          ";
+126        else if 1<=COATS<=2 then COATS_GROUP="1-2 orders";
+127        else COATS_GROUP="3+ orders";
+128
+129        if DINING EQ 0 then DINING_GROUP="No orders                          ";
+130        else if 1<=DINING<=2 then DINING_GROUP="1-2 orders";
+131        else DINING_GROUP="3+ orders";
+132
+133        if DISHES EQ 0 then DISHES_GROUP="No orders                          ";
+134        else if 1<=DISHES<2 then DISHES_GROUP="one orders";
+135        else DISHES_GROUP="2+ orders";
+136
+137        if DOMESTIC EQ 0 then DOMESTIC_GROUP="No orders                          ";
+138        else if 1<=DOMESTIC<=2 then DOMESTIC_GROUP="1-2 orders";
+139        else DOMESTIC_GROUP="3+ orders";
+140
+141        if FLATWARE EQ 0 then FLATWARE_GROUP="No orders                          ";
+142        else if 1<=FLATWARE<2 then FLATWARE_GROUP="one orders";
+143        else FLATWARE_GROUP="2+ orders";
+144
+145        if HHAPPAR EQ 0 then HHAPPAR_GROUP="No orders                          ";
+146        else if 1<=HHAPPAR<=2 then HHAPPAR_GROUP="1-2 orders";
+147        else HHAPPAR_GROUP="3+ orders";
+148
+149        if HOMEACC EQ 0 then HOMEACC_GROUP="No orders                          ";
+150        else if 1<=HOMEACC<2 then HOMEACC_GROUP="one orders";
+151        else HOMEACC_GROUP="2+ orders";
+152
+153        if JEWELRY EQ 0 then JEWELRY_GROUP="No orders                          ";
+154        else if 1<=JEWELRY<2 then JEWELRY_GROUP="one orders";
+155        else JEWELRY_GROUP="2+ orders";
+156
+157        if KITCHEN EQ 0 then KITCHEN_GROUP="No orders                          ";
+158        else if 1<=KITCHEN<2 then KITCHEN_GROUP="one orders";
+159        else KITCHEN_GROUP="2+ orders";
+160
+161        if LAMPS EQ 0 then LAMPS_GROUP="No orders                          ";
+162        else if 1<=LAMPS<2 then LAMPS_GROUP="one orders";
+163        else LAMPS_GROUP="2+ orders";
+164
+165        if LEISURE EQ 0 then LEISURE_GROUP="No orders                          ";
+166        else if 1<=LEISURE<2 then LEISURE_GROUP="one orders";
+167        else LEISURE_GROUP="2+ orders";
+168
+169        if LINENS EQ 0 then LINENS_GROUP="No orders                          ";
+170        else if 1<=LINENS<2 then LINENS_GROUP="one orders";
+171        else LINENS_GROUP="2+ orders";
+172
+173        if MENSWARE EQ 0 then MENSWARE_GROUP="No orders                          ";
+174        else if 1<=MENSWARE<2 then MENSWARE_GROUP="one orders";
+175        else MENSWARE_GROUP="2+ orders";
+176
+177        if OUTDOOR EQ 0 then OUTDOOR_GROUP="No orders                          ";
+178        else if 1<=OUTDOOR<2 then OUTDOOR_GROUP="one orders";
+179        else OUTDOOR_GROUP="2+ orders";
+180
+181        if TOWELS EQ 0 then TOWELS_GROUP="No orders                          ";
+182        else if 1<=TOWELS<=2 then TOWELS_GROUP="1-2 orders";
+183        else TOWELS_GROUP="3+ orders";
+184
+185        if WAPPAR EQ 0 then WAPPAR_GROUP="No orders                          ";
+186        else if 1<=WAPPAR<=2 then WAPPAR_GROUP="1-2 orders";
+187        else WAPPAR_GROUP="3+ orders";
+188
+189        if WCOAT EQ 0 then WCOAT_GROUP="No orders                          ";
+190        else if 1<=WCOAT<=2 then WCOAT_GROUP="1-2 orders";
+191        else WCOAT_GROUP="3+ orders";
+192
+193        run;
+
+NOTE: There were 40 observations read from the data set CY.CUS_BEHAVIORS.
+NOTE: The data set CY.CUS_EDA_GROUP has 40 observations and 76 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+194
+195
+196
+197        PROC SQL;
+198         CREATE TABLE R_F_M AS
+199         SELECT PURCHASE, ACCTNUM, DAYS_BECUS, JOB, MARITAL, SEX, AGE,
+200                RACE, EDLEVEL, NUMKIDS, NUMCARS, STATENAME, REGION,
+201                INCOME, HOMEVAL,APRTMNT, TELIND, TMKTORD,VALRATIO_GROUP,VALRATIO,
+202        		PROMO7_GROUP, PROMO13_GROUP,
+203                INPUT(FREQUENT_SCORE,BEST.)AS FREQUENCY_SCORE ,
+204                INPUT(RECENCY_SCORE,BEST.) AS RECENCY_SCORE,
+205                INPUT(AMOUNT_SCORE,BEST.) AS MONETARY_SCORE
+206         FROM cy.cus_eda_group
+207         ;
+208         QUIT;
+NOTE: Table WORK.R_F_M created, with 40 rows and 25 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+209
+210
+211        *CALCULATE AVERAGE R_F_M SCORES;
+212         DATA R_F_M01;
+213          SET R_F_M;
+214          RFM_SCORE = ROUND(MEAN(RECENCY_SCORE,FREQUENCY_SCORE,MONETARY_SCORE),.01);
+215        RUN;
+
+NOTE: There were 40 observations read from the data set WORK.R_F_M.
+NOTE: The data set WORK.R_F_M01 has 40 observations and 26 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+216
+217
+218        PROC SORT DATA = R_F_M01 OUT=R_F_M02;
+219         BY DESCENDING RFM_SCORE;
+220        RUN;
+NOTE: There were 40 observations read from the data set WORK.R_F_M01.
+NOTE: The data set WORK.R_F_M02 has 40 observations and 26 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+221        PROC PRINT DATA = R_F_M02;
+222        RUN;
+
+NOTE: There were 40 observations read from the data set WORK.R_F_M02.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+223
+224
+225        *SEGMENTATION USING R AND F;
+226
